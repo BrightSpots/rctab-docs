@@ -110,6 +110,34 @@ nav:
 #    - Expected Outcome RCV Test Sets Single-Winner: tdp/expected-outcome-rcv-test-sets-single-winner.md
 #    - Ranked Choice Voting Laws: tdp/ranked-choice-voting-laws.md
 #    - 22-Month Archiving Procedure: tdp/22-month-archiving-procedure.md
+  - TDP:
+    - Overview and Scope: technical-data-package/index.md
+    - System Overview: technical-data-package/system-overview.md
+    - Data Formats (CVR Inputs and Results Outputs): technical-data-package/data-formats.md
+    - Security:
+      - Overview: technical-data-package/security/index.md
+      - Access Control: technical-data-package/security/access-control.md
+      - Software and Data Integrity: technical-data-package/security/software-and-data-integrity.md
+      - Audit Log: technical-data-package/security/audit-log.md
+      - Windows Hardening Procedure: technical-data-package/security/windows-hardening.md
+    - Software Installation:
+      - Overview: technical-data-package/installation/index.md
+      - Procurement of RCTab and COTS Software: technical-data-package/installation/procurement.md
+      - Storage Media Preparation: technical-data-package/installation/storage-media.md
+      - Baseline Image and Replication: technical-data-package/installation/baseline-image.md
+      - Trusted Build: technical-data-package/installation/trusted-build.md
+    - Setup Inspection: technical-data-package/setup-inspection.md
+    - System Operations:
+      - Overview: technical-data-package/operations/index.md
+      - Errors, Messages and Recovery: technical-data-package/operations/errors-and-recovery.md
+      - Logic and Accuracy Testing: technical-data-package/operations/logic-and-accuracy-testing.md
+      - Media Transport and Record Storage: technical-data-package/operations/media-transport-and-storage.md
+    - Auditing RCTab Results: technical-data-package/auditing.md
+    - Maintenance and Troubleshooting: technical-data-package/maintenance.md
+    - Training and Personnel: technical-data-package/training-and-personnel.md
+    - Development, Testing and Quality Assurance: technical-data-package/development-and-quality-assurance.md
+    - Change Notes (v1.3.2 to v2.1.1): technical-data-package/change-notes.md
+    - VVSG 2.0 Requirements Crosswalk: technical-data-package/requirements-crosswalk.md
   - User Guide:
     - Quick Start: user_guide/user_guide.md
     - Extended: user_guide/user_guide_extended.md

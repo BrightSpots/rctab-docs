@@ -37,7 +37,7 @@ Both modes use the same configuration, CVR reading, tabulation and output code. 
 | Vote data | `CastVoteRecord`, `CandidateRankingsList`, `CandidatesAtRanking` | Hold each cast vote record's rankings and track which candidate it counts for in each round. |
 | Tabulation | `Tabulator`, `RoundTally`, `TallyTransfers`, `Tiebreak` | Count votes round by round, apply overvote, skipped-ranking and other voter error rules, eliminate candidates, elect winners, transfer surplus votes and resolve ties. |
 | Output | `OutputWriter` | Write the results reports, including per-precinct and per-batch reports when configured. |
-| Integrity and logging | `AuditableFile`, `Logger`, `SecuritySignatureValidation`, `SecurityXmlParsers`, `SecurityConfig` | Make output files read-only and record their hashes, write the audit and operator logs, and verify the digital signatures on Hart CVR files. |
+| Integrity and logging | `AuditableFile`, `Logger`, `SecuritySignatureValidation`, `SecurityXmlParsers`, `SecurityConfig` | Make output files read-only and record their hashes, and write the audit and operator logs. |
 | Graphical interface | `GuiApplication`, `GuiConfigController`, `GuiTabulateController`, `GuiTiebreakerController`, `GuiContext`, `EditableTableCellInline`, `EditableTableCellPopup` | Provide the screens for editing configurations, tabulating and entering tiebreak choices. |
 | Utilities | `FileUtils`, `Utils`, `MemoryManager`, `ApplicationRestarter` | File and folder handling, system checks, and memory sizing, including restarting RCTab with more memory when needed. |
 

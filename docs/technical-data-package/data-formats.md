@@ -94,11 +94,11 @@ Each tabulation writes its files to a new folder named `<timestamp> Results`, in
 | `<timestamp>_detailed_report.json` | Every tabulation | [Results report JSON](#results-report-json) |
 | `<timestamp>_rctab_cvr.csv` | Every tabulation | [RCTab CVR CSV](#rctab-cvr-csv) |
 | `<timestamp>_cdf_cvr.json` | When Generate CDF JSON is on, or when converting to CDF | [Writing CDF files](#writing-cdf-files) |
-| `<timestamp>_audit_<n>.log` | Every tabulation | [Audit Log](security/audit-log.md) |
+| `Log\<timestamp>_audit_<n>.log` | Every tabulation | [Audit Log](security/audit-log.md) |
 
 When tabulation by precinct or by batch is turned on, RCTab also writes a detailed report CSV and JSON for each precinct or batch, in a subfolder named `Tabulate by Precinct` or `Tabulate by Batch`. These files are named `<timestamp>_<precinct or batch ID>_<precinct|batch>_detailed_report.csv` (and `.json`), with characters that are not allowed in file names replaced.
 
-When each output file is complete, RCTab makes it read-only and records its hash in the audit log.
+When each output file is complete, RCTab makes it read-only, records its hash in the audit log and writes the hash to a `.hash` file in a `Checksums` subfolder; see [Software and Data Integrity](security/software-and-data-integrity.md#output-files-and-audit-logs).
 
 ## Results report CSV
 

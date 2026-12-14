@@ -42,4 +42,4 @@ Jurisdictions should complete and keep a copy of this template with their electi
 
 ## Output folder
 
-RCTab will not tabulate if its output folder is inside the Windows user folders (anything under `C:\Users`). Use a folder outside them, such as `C:\RCTab\output`, and set it in the configuration's Output tab.
+RCTab writes its results to the output folder set on the configuration's **Output** tab, and does not restrict where that folder is. Create one folder for RCTab results, such as `C:\RCTab\output`, and use it for every tabulation, so that results are kept in one known place.

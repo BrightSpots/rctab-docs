@@ -39,8 +39,6 @@ When RCTab finishes writing each results file, CVR file and audit log file, it:
 3. writes the hash to a `.hash` file containing `sha512: ` followed by the hash in lowercase hexadecimal, in a `Checksums` subfolder next to the file (for example, `2026-11-03_21-15 Results Checksums\2026-11-03_21-15_summary_report.csv.hash`); and
 4. sets both the file and its `.hash` file to read-only. If a file cannot be made read-only, RCTab logs a warning.
 
-RCTab also refuses to tabulate if the configured output folder is inside the Windows user folders.
-
 ### Limits of these protections
 
 The read-only setting can be cleared, and files deleted, by anyone using the computer, which is why the two-person team matters. The `.hash` files are stored next to the files they describe, so someone able to change a file could also change its `.hash` file. To detect this, record the hashes from the logs somewhere outside the RCTab computer, for example on the use log or in the election record, at the time of tabulation.

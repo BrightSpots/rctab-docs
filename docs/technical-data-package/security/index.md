@@ -14,7 +14,7 @@ The security of an RCTab installation rests on these layers:
 | Platform | Windows is installed offline, hardened, encrypted with BitLocker and has all networking disabled. A firmware (BIOS) password prevents booting from other media. | Jurisdiction procedure ([Windows Hardening Procedure](windows-hardening.md)) |
 | Access control | Every use is by a two-person team, both trained in these security procedures, recorded in a use log. The firmware and Windows passwords are held only by authorized staff. | Jurisdiction procedure ([Access Control](access-control.md)) |
 | Software integrity | RCTab is obtained from RCVRC's official releases and verified against published SHA-512 hashes before installation and during setup inspection. | RCTab release process and jurisdiction procedure ([Software and Data Integrity](software-and-data-integrity.md)) |
-| Data integrity | RCTab records SHA-512 hashes of every input CVR file and every output file in its audit log, makes its output files read-only, refuses to write output inside Windows user folders, and stops if the CVRs change between checking and tabulating. | RCTab ([Software and Data Integrity](software-and-data-integrity.md)) |
+| Data integrity | RCTab records SHA-512 hashes of every input CVR file and every output file in its audit log, makes its output files read-only, and stops if the CVRs change between checking and tabulating. | RCTab ([Software and Data Integrity](software-and-data-integrity.md)) |
 | Accountability | RCTab writes a detailed audit log of each tabulation, including the operator's name, the Windows user, the full contest configuration and how every CVR was counted in every round. | RCTab ([Audit Log](audit-log.md)) |
 
 ### What RCTab does not do
@@ -26,7 +26,6 @@ RCTab has no networking, wireless or remote access functions, and it does not se
 | Function | What it does | What the user does |
 |---|---|---|
 | Output protection | Each output file is made read-only when complete, and its SHA-512 hash is written to the audit log and to a `.hash` file. | Record the hashes outside the RCTab computer for later verification. |
-| Output folder restriction | RCTab will not tabulate if the output folder is inside the Windows user folders (for example, `C:\Users\...\Documents`). | Choose an output folder such as `C:\RCTab\output`. |
 | Input hashing | RCTab records the SHA-512 hash of each CVR file, or of each file in a CVR folder, in the audit log. | Compare the hashes with hashes of the CVR exports taken on the voting system, as part of the [audit](../auditing.md). |
 | CVR re-check | RCTab counts the CVRs when the user checks ballot counts, counts them again when tabulation starts, and stops if the numbers differ. | Check ballot counts before tabulating, and compare the count with the voting system's count. |
 | Operator identification | RCTab requires the operator's name before tabulating and records it, with the Windows user and computer name, in the audit log. | Enter the names of both members of the two-person team. |

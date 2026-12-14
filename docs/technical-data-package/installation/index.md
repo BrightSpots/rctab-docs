@@ -4,7 +4,7 @@ This section lists the software installed on an RCTab computer and describes how
 
 ## Where RCTab may be installed
 
-RCTab can be installed in any folder on the RCTab computer. The folder RCTab writes its results to is the only one restricted: RCTab refuses to tabulate if the output folder is anywhere under `C:\Users`, which includes the Windows user folders such as Desktop, Documents and Downloads. See [Output folder](../security/access-control.md#output-folder).
+RCTab can be installed in any folder on the RCTab computer, and it can write its results to any folder. See [Output folder](../security/access-control.md#output-folder).
 
 ## Software installed on an RCTab computer
 

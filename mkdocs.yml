@@ -136,7 +136,7 @@ nav:
     - Maintenance and Troubleshooting: technical-data-package/maintenance.md
     - Training and Personnel: technical-data-package/training-and-personnel.md
     - Development, Testing and Quality Assurance: technical-data-package/development-and-quality-assurance.md
-    - Change Notes (v1.3.2 to v2.1.1): technical-data-package/change-notes.md
+    - Change Notes (v1.3.1 to v2.1.1): technical-data-package/change-notes.md
     - VVSG 2.0 Requirements Crosswalk: technical-data-package/requirements-crosswalk.md
   - User Guide:
     - Quick Start: user_guide/user_guide.md

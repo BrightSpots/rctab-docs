@@ -9,9 +9,9 @@ RCTab's code is protected by a combination of controls:
 - **Verified source.** RCTab is installed only from an official RCVRC release, or from a trusted build, whose SHA-512 hash is checked before installation. See [Procurement](../installation/procurement.md) and [Trusted Build](../installation/trusted-build.md).
 - **Operating system protection.** Windows prevents programs from modifying each other's code in memory.
 - **Two-person team.** The computer is only used by a two-person team, both aware of these procedures, so neither can change the installed software unobserved. See [Access Control](access-control.md).
-- **No other software.** Only Windows, RCTab and the supporting software listed in the [Windows Hardening Procedure](windows-hardening.md) are installed, and the computer is never connected to a network.
-- **Encryption at rest.** The system drive is encrypted with BitLocker, so the code cannot be changed by removing the drive and modifying it on another computer.
-- **Inspection.** Before each election's use, staff check that the installed RCTab matches the verified release. See [Setup Inspection](../setup-inspection.md).
+- **Dedicated, offline computer.** The computer is used only for RCTab and is never connected to a network, which limits the ways other software could reach RCTab's code.
+- **Locked storage.** The computer is kept in a locked room with restricted, logged entry, so that no one can replace or remove its storage unobserved. See [Physical security](index.md#physical-security).
+- **Inspection and reinstallation.** Before each election's use, staff check the RCTab version and the baseline installer's hash, and they reinstall RCTab from that installer whenever the installed copy is in doubt. See [Setup Inspection](../setup-inspection.md).
 
 ## Protecting data
 

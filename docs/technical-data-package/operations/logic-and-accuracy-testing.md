@@ -70,7 +70,7 @@ If the difference cannot be explained, keep the logs and results and contact RCV
 
 The test deck tests RCTab's round-by-round logic. Complete L&A testing also covers:
 
-- **Full turnout.** On the hardware to be used for the election, tabulate a contest with as many ballots as a full-turnout election, by repeating one of the test deck's contests. The rounds, eliminations, winners and inactive ballots should be the same, with every total multiplied by the same factor.
+- **Full turnout.** On the computer to be used for the election, tabulate a contest with as many ballots as a full-turnout election, by repeating one of the test deck's contests. The rounds, eliminations, winners and inactive ballots should be the same, with every total multiplied by the same factor.
 - **Results reporting.** If results are published through other systems, test the whole path from RCTab's reports to public display.
 - **Bringing CVRs together.** Rehearse how CVRs will be collected and carried to the RCTab computer on election night, with the chain-of-custody steps in [Media Transport and Record Storage](media-transport-and-storage.md).
 - **Write-ins.** Confirm the jurisdiction's procedures for write-in adjudication and for undeclared write-ins, and that RCTab is configured to identify undeclared write-ins in the CVRs correctly.

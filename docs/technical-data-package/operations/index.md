@@ -33,7 +33,7 @@ RCTab supports single-winner and multi-winner ranked choice voting, with options
 - RCTab reads CVRs in the formats listed in [Data Formats](../data-formats.md). Candidate names in the configuration must match the CVRs exactly, or be listed as aliases.
 - RCTab keeps no election data between runs. Each tabulation starts from the configuration and CVR files.
 - The largest contest RCTab can tabulate depends on the computer's memory. If RCTab runs out of memory while reading CVRs, it offers to restart with more memory.
-- RCTab does not print. Reports are files that can be opened and printed with LibreOffice.
+- RCTab does not print. Reports are CSV and JSON files that can be opened and printed with any spreadsheet program or text editor.
 
 ## Roles
 
@@ -41,7 +41,7 @@ RCTab has one level of access: anyone who can start it can use every function. T
 
 | Role | Responsibilities | Modes used |
 |---|---|---|
-| Two-person team (election staff) | Prepare the computer, install RCTab, perform setup inspection, create and check contest configurations, run logic and accuracy testing, tabulate, verify and archive results. Both members are trained in RCTab and its security procedures and are present for every use. | GUI and CLI |
+| Two-person team (election staff) | Install RCTab, perform setup inspection, create and check contest configurations, run logic and accuracy testing, tabulate, verify and archive results. Both members are trained in RCTab and its security procedures and are present for every use. | GUI and CLI |
 | Approving election official | Approves the contest configuration's rules against the jurisdiction's law, and accepts the results | None; reviews the configuration summary and reports |
 | RCVRC | Provides RCTab releases, documentation, training and technical support | None on the jurisdiction's computer |
 
@@ -96,7 +96,7 @@ Exact dates depend on the jurisdiction's laws and its voting system's schedule. 
 
 | When | Task | Described in |
 |---|---|---|
-| Well before the election, or when a new RCTab version is adopted | Prepare and harden the computer; install RCTab and record its baseline | [Windows Hardening Procedure](../security/windows-hardening.md), [Software Installation](../installation/index.md) |
+| Well before the election, or when a new RCTab version is adopted | Install RCTab and record its baseline | [Software Installation](../installation/index.md) |
 | Before the election | Train two-person teams | [Training and Personnel](../training-and-personnel.md) |
 | After ballot definition is final | Create each RCV contest's configuration and have it approved | User Guide |
 | Before the voting system's logic and accuracy test | Perform setup inspection | [Setup Inspection](../setup-inspection.md) |
@@ -123,7 +123,7 @@ To isolate a problem, run these in order: check the version, validate the config
 - **Technical support:** contact RCVRC at info@rcvresources.org.
 - **Defects:** report them to RCVRC, which tracks them publicly at [github.com/BrightSpots/rcv/issues](https://github.com/BrightSpots/rcv/issues).
 - **New RCTab releases:** RCVRC announces each release. A jurisdiction adopts a new release by following [Software Installation](../installation/index.md), then [Setup Inspection](../setup-inspection.md) and [Logic and Accuracy Testing](logic-and-accuracy-testing.md) after completing jurisdiction processes for certification and approval of new versions.
-- **Hardware upgrades and maintenance:** see [Maintenance and Troubleshooting](../maintenance.md).
+- **Maintenance:** see [Maintenance and Troubleshooting](../maintenance.md).
 
 ## Reference documents
 

@@ -8,7 +8,7 @@ This Technical Data Package (TDP) documents RCTab v2.1.1 for review by a voting 
 |---|---|
 | System | RCTab, a ranked choice voting tabulator |
 | Version | v2.1.1 |
-| Platform | Windows, 64-bit (x64) |
+| Platform | Any 64-bit (x64) Windows computer; see [The Windows computer](system-overview.md#the-windows-computer) |
 | Manufacturer | Ranked Choice Voting Resource Center (RCVRC) |
 | Standard | Voluntary Voting System Guidelines (VVSG) 2.0, for the requirements that apply to RCTab |
 
@@ -18,12 +18,12 @@ This Technical Data Package (TDP) documents RCTab v2.1.1 for review by a voting 
 |---|---|
 | [System Overview](system-overview.md) | What RCTab does, its architecture and components, the software it is built from, and the environment it runs in. |
 | [Data Formats](data-formats.md) | Each CVR format RCTab reads and each results and CVR file it writes. |
-| [System Security](security/index.md) | RCTab's security architecture and functions, and the procedures a jurisdiction follows to use RCTab securely: [Access Control](security/access-control.md), [Software and Data Integrity](security/software-and-data-integrity.md), the [Audit Log](security/audit-log.md) and the [Windows Hardening Procedure](security/windows-hardening.md). |
-| [Software Installation](installation/index.md) | Obtaining and installing RCTab and the software it runs with: [Procurement](installation/procurement.md), [Storage Media Preparation](installation/storage-media.md), the [Baseline Image](installation/baseline-image.md) and the [Trusted Build](installation/trusted-build.md). |
-| [Setup Inspection](setup-inspection.md) | Confirming before each election that the RCTab computer is set up as intended. |
+| [System Security](security/index.md) | RCTab's security architecture and functions, and the procedures a jurisdiction follows to use RCTab securely: [Access Control](security/access-control.md), [Software and Data Integrity](security/software-and-data-integrity.md), and the [Audit Log](security/audit-log.md). |
+| [Software Installation](installation/index.md) | Obtaining and installing RCTab: [Procurement](installation/procurement.md), [Storage Media Preparation](installation/storage-media.md), the [Baseline Image](installation/baseline-image.md) and the [Trusted Build](installation/trusted-build.md). |
+| [Setup Inspection](setup-inspection.md) | Confirming before each election that RCTab is installed as intended and ready to use. |
 | [System Operations](operations/index.md) | Running RCTab for an election, with [Errors, Messages and Recovery](operations/errors-and-recovery.md), [Logic and Accuracy Testing](operations/logic-and-accuracy-testing.md) and [Media Transport and Record Storage](operations/media-transport-and-storage.md). |
 | [Auditing RCTab Results](auditing.md) | The records RCTab provides for audits and how to check its results, including by hand. |
-| [Maintenance and Troubleshooting](maintenance.md) | Maintaining an RCTab computer, diagnosing problems, and the parts and materials needed. |
+| [Maintenance and Troubleshooting](maintenance.md) | Maintaining an RCTab installation, diagnosing problems, and the parts and materials needed. |
 | [Training and Personnel](training-and-personnel.md) | The staff and training a jurisdiction needs, and which functions the jurisdiction and RCVRC each perform. |
 | [Development, Testing and Quality Assurance](development-and-quality-assurance.md) | How RCTab is developed, reviewed, tested and released, and the tests RCVRC runs on every change. |
 | [Change Notes](change-notes.md) | Changes to RCTab between v1.3.1 and v2.1.1. |

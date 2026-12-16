@@ -119,7 +119,6 @@ nav:
       - Access Control: technical-data-package/security/access-control.md
       - Software and Data Integrity: technical-data-package/security/software-and-data-integrity.md
       - Audit Log: technical-data-package/security/audit-log.md
-      - Windows Hardening Procedure: technical-data-package/security/windows-hardening.md
     - Software Installation:
       - Overview: technical-data-package/installation/index.md
       - Procurement of RCTab and COTS Software: technical-data-package/installation/procurement.md

@@ -1,6 +1,6 @@
 # Software Installation
 
-This section lists the software installed on an RCTab computer and describes how to install RCTab. Installation is done by a two-person team (see [Access Control](../security/access-control.md)) after the computer has been prepared with the [Windows Hardening Procedure](../security/windows-hardening.md).
+This section lists the software installed on an RCTab computer and describes how to install RCTab. Installation is done by a two-person team (see [Access Control](../security/access-control.md)) on any [Windows computer](../system-overview.md#the-windows-computer) the jurisdiction provides.
 
 ## Where RCTab may be installed
 
@@ -10,9 +10,8 @@ RCTab can be installed in any folder on the RCTab computer, and it can write its
 
 | Software | How it is installed | Election-specific |
 |---|---|---|
-| Microsoft Windows, its updates and Microsoft Defender definitions | [Windows Hardening Procedure](../security/windows-hardening.md) | No |
-| LibreOffice and XML Notepad | [Windows Hardening Procedure](../security/windows-hardening.md) | No |
-| RCTab, including its Java runtime and libraries | This page | Yes |
+| Microsoft Windows | Already on the computer; provided and maintained by the jurisdiction | No |
+| RCTab, including its Java runtime and libraries | With the RCTab installer, as described on this page | Yes |
 
 The full identification of each piece of software, including versions and manufacturers, is in the [System Overview](../system-overview.md#software-inventory).
 
@@ -24,8 +23,7 @@ RCTab is the only election-specific software on the computer. It is the same sof
 
 - The RCTab Windows installer for the version being installed, `rctab_<version>_Windows_X64.exe`, and its hash file, `rctab_<version>_Windows_X64.exe.sha512`, obtained as described in [Procurement](procurement.md). The installer contains everything RCTab needs, including its Java runtime; nothing else has to be installed first.
 - Trusted removable media holding the installer and hash file, prepared as described in [Storage Media Preparation](storage-media.md).
-- The RCTab computer, hardened and with the [output folder created](../security/access-control.md#output-folder).
-- Windows Command Prompt, which is part of Windows, to verify hashes.
+- The RCTab [Windows computer](../system-overview.md#the-windows-computer). Its built-in Command Prompt is used to verify hashes.
 
 ## Installing RCTab
 

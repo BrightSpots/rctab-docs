@@ -21,15 +21,15 @@ Use separate, labeled media for each purpose, prepared as described in [Storage 
 RCTab requires no special handling beyond that of any desktop or laptop computer. When the RCTab computer is moved:
 
 - shut it down fully before moving it;
-- move it in a sealed case or with its ports' seals intact, accompanied by a two-person team, and record the move on a chain-of-custody form; and
-- on arrival, check the seals and perform [Setup Inspection](../setup-inspection.md) before using it.
+- keep it with a two-person team, and record the move on a chain-of-custody form; and
+- on arrival, perform [Setup Inspection](../setup-inspection.md) before using it.
 
-Protect the computer and media from extremes of temperature and humidity, moisture, strong magnetic fields and physical shock, following their manufacturers' instructions.
+Follow the manufacturers' instructions for handling and storing the computer and media.
 
 ## Storage
 
 - Store the RCTab computer, all RCTab media and the baseline installer media in a locked room with restricted, logged entry. See [Physical security](../security/index.md#physical-security).
-- Store passwords and the BitLocker recovery key separately from the computer, under the jurisdiction's procedures for election passwords.
+- Store passwords separately from the computer, under the jurisdiction's procedures for election passwords.
 - Store encrypted RCVRC-supplied USB drives separately from their PINs.
 
 ## Archiving

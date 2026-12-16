@@ -41,6 +41,14 @@ Both modes use the same configuration, CVR reading, tabulation and output code. 
 | Graphical interface | `GuiApplication`, `GuiConfigController`, `GuiTabulateController`, `GuiTiebreakerController`, `GuiContext`, `EditableTableCellInline`, `EditableTableCellPopup` | Provide the screens for editing configurations, tabulating and entering tiebreak choices. |
 | Utilities | `FileUtils`, `Utils`, `MemoryManager`, `ApplicationRestarter` | File and folder handling, system checks, and memory sizing, including restarting RCTab with more memory when needed. |
 
+## The Windows computer
+
+RCTab runs on any 64-bit (x64) Windows computer with a version of Windows that Microsoft supports. It does not require a particular manufacturer, model, Windows edition or Windows configuration. Suggested memory is in [Sizing the computer](maintenance.md#sizing-the-computer).
+
+The computer and Windows are not part of RCTab. The jurisdiction provides, secures, updates and maintains them under its own information security policies. The procedures in this TDP ask only that the computer is used only for RCTab, is never connected to a network, and is kept in a locked room when not in use.
+
+Each time RCTab starts, it records the Windows name and version in its operator log, so the platform used is always on record.
+
 ## Software inventory
 
 This section identifies every piece of software that makes up RCTab or is used to build and install it, and states where each was obtained.
@@ -86,10 +94,11 @@ These libraries depend in turn on other open-source libraries (for example, Apac
 
 ### Operating system (COTS, unmodified)
 
-RCTab runs on an unmodified commercial copy of Microsoft Windows, configured according to the [Windows Hardening Procedure](security/windows-hardening.md).
+RCTab runs on Microsoft Windows, which comes with the computer the jurisdiction provides. It is not distributed with RCTab and is not election-specific.
 
-!!! warning "To do"
-    State the supported Windows versions and editions for v2.1.1.
+| Product name | Version | Manufacturer | Manufacturer contact | Type | Documentation |
+|---|---|---|---|---|---|
+| Microsoft Windows, 64-bit (x64) | Any version supported by Microsoft | Microsoft | [microsoft.com](https://www.microsoft.com) | COTS software | [support.microsoft.com](https://support.microsoft.com) |
 
 ### Build and installation software
 
@@ -111,6 +120,6 @@ RCVRC declares that every procured software item in RCTab was obtained directly 
 - **Java libraries**, including JavaFX, are downloaded by the build from Maven Central (repo1.maven.org), the official repository where their maintainers publish them.
 - **The Java development kit and runtime** are Eclipse Temurin builds published by Eclipse Adoptium.
 - **Gradle** is downloaded from services.gradle.org by the Gradle wrapper.
-- **Microsoft Windows** is procured by the jurisdiction from Microsoft or a licensed reseller; see [Procurement of RCTab and COTS Software](installation/procurement.md).
+- **Microsoft Windows** is procured by the jurisdiction, usually with the computer, from the manufacturer or a licensed reseller; see [Procurement of RCTab and COTS Software](installation/procurement.md).
 
 Each RCTab release publishes, for each platform, a dependency checksum file (`rctab_<version>_<platform>.checksums.csv`). It lists every library used to build that release with its SHA-1 and SHA-256 checksums and a link to the checksum Maven Central publishes for the same file, so anyone can confirm that the libraries in RCTab match those published by their maintainers.

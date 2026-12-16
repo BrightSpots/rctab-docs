@@ -19,7 +19,7 @@ RCTab is developed in the open at [github.com/BrightSpots/rcv](https://github.co
 
 ### Components from outside suppliers
 
-RCTab's third-party libraries and Java runtime are obtained only from their maintainers' official distribution channels, at fixed versions, and their checksums are published with each release; see [Provenance of procured software](system-overview.md#provenance-of-procured-software). A new library version is adopted only through a reviewed pull request that passes the full test suite. The hardware and operating system RCTab runs on are commercial products obtained from their manufacturers or authorized resellers; see [Parts and materials](maintenance.md#parts-and-materials).
+RCTab's third-party libraries and Java runtime are obtained only from their maintainers' official distribution channels, at fixed versions, and their checksums are published with each release; see [Provenance of procured software](system-overview.md#provenance-of-procured-software). A new library version is adopted only through a reviewed pull request that passes the full test suite. The [Windows computer](system-overview.md#the-windows-computer) RCTab runs on is a commercial product the jurisdiction obtains from its manufacturer or an authorized reseller; see [Parts and materials](maintenance.md#parts-and-materials).
 
 ## Modularity
 

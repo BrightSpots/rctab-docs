@@ -1,6 +1,6 @@
 # Storage Media Preparation
 
-RCTab is installed, and Windows updates and supporting software are brought to the RCTab computer, on removable storage media, usually USB drives. This page describes how those media are kept trusted and how they are erased before use. How media are handled when moving CVRs and results during an election is described in [Media Transport and Record Storage](../operations/media-transport-and-storage.md).
+RCTab is brought to the RCTab computer on removable storage media, usually USB drives. This page describes how those media are kept trusted and how they are erased before use. How media are handled when moving CVRs and results during an election is described in [Media Transport and Record Storage](../operations/media-transport-and-storage.md).
 
 ## Trusted storage media
 
@@ -16,13 +16,11 @@ RCVRC-supplied RCTab USB drives are hardware-encrypted and PIN-protected. Keep t
 
 ## Erasing storage media before use
 
-Before media are first used for RCTab, and before media are reused for a different purpose (for example, to carry software updates after carrying CVRs), remove everything previously stored on them:
+Before media are first used for RCTab, and before media are reused for a different purpose (for example, to carry an RCTab installer after carrying CVRs), remove everything previously stored on them:
 
-1. On the computer used to prepare the media, open **File Explorer** and select **This PC**.
-2. Right-click the drive and select **Format**.
-3. Leave the settings as they are, but clear the **Quick Format** check box so that the whole drive is overwritten.
-4. Select **Start** and confirm the warning that all data will be erased.
-5. When formatting finishes, label the media with its purpose and the date it was prepared.
+1. Format the media on the computer used to prepare them. Formatting erases all files on them.
+2. Open the media and confirm that they are empty.
+3. Label the media with their purpose and the date they were prepared.
 
 For an RCVRC-supplied encrypted USB drive, unlock it with its PIN before formatting.
 

@@ -1,6 +1,6 @@
 # Maintenance and Troubleshooting
 
-This section is written for the election staff who maintain an RCTab computer. It describes RCTab from a maintenance point of view, the preventive maintenance to do between elections, how to diagnose and correct problems, and the parts and materials needed.
+This section is written for the election staff who maintain an RCTab installation. It describes RCTab from a maintenance point of view, the preventive maintenance to do between elections, how to diagnose and correct problems, and the parts and materials needed.
 
 ## RCTab from a maintenance point of view
 
@@ -8,8 +8,7 @@ An RCTab installation has no special-purpose hardware and no firmware. It is mad
 
 | Component | Maintained by | Fault isolation |
 |---|---|---|
-| A commercial desktop or laptop computer | The jurisdiction, with the computer manufacturer's support | Faults in starting, displaying, storage or USB ports are hardware or Windows faults |
-| Microsoft Windows, hardened | The jurisdiction, following the [Windows Hardening Procedure](security/windows-hardening.md) | Faults outside RCTab, such as Windows errors or failed updates |
+| A [Windows computer](system-overview.md#the-windows-computer) | The jurisdiction, under its own policies | Faults outside RCTab, such as the computer not starting, Windows errors, or problems with the display or storage |
 | RCTab, including its Java runtime and libraries | The jurisdiction installs it; RCVRC supplies and supports it | Faults reported in RCTab's messages or logs |
 | Removable media | The jurisdiction | Files that cannot be read or copied |
 
@@ -24,7 +23,7 @@ RCTab's role in the election is tabulation and reporting only: election preparat
 
 ## Preventive maintenance
 
-RCTab has no database, so it needs no database performance analysis or tuning. Its preventive maintenance is:
+The jurisdiction maintains the computer and Windows under its own policies. RCTab has no database, so it needs no database performance analysis or tuning. Its preventive maintenance is:
 
 | Task | When | Personnel | Resources | Coordinate with |
 |---|---|---|---|---|
@@ -42,6 +41,7 @@ Start with the messages RCTab shows, and follow [Errors, Messages and Recovery](
 |---|---|---|
 | RCTab software fault, or software that may have changed | Reinstall RCTab from the baseline installer (see [Reinstalling RCTab on demand](setup-inspection.md#reinstalling-rctab-on-demand)), then run logic and accuracy testing. If the fault persists, report it to RCVRC with the logs. | Two-person team; baseline installer media |
 | Media that cannot be read | Prepare new media and copy the files again from their source. | Two-person team; prepared media |
+| Faulty computer or Windows | Install RCTab on another Windows computer, following [Replicating the configuration on other computers](installation/baseline-image.md#replicating-the-configuration-on-other-computers), then run [Setup Inspection](setup-inspection.md). Repair or replace the faulty computer under the jurisdiction's own arrangements with its supplier. | Two-person team; another Windows computer; baseline installer media |
 
 ### Upgrades
 
@@ -52,15 +52,14 @@ When any part of the system is upgraded, coordinate it with the other parts:
 
 ## Parts and materials
 
-RCTab runs on commercial off-the-shelf hardware from any manufacturer. No special maintenance equipment is needed. The approved parts and materials are:
+RCTab runs on any commercial off-the-shelf [Windows computer](system-overview.md#the-windows-computer). No special maintenance equipment is needed. The approved parts and materials are:
 
-| Item | Type | Size, value or range                                                                                                                        | Manufacturer designation | Quantity                                                    | Source |
-|---|---|---------------------------------------------------------------------------------------------------------------------------------------------|---|-------------------------------------------------------------|---|
-| Computer | 64-bit (x64) desktop or laptop | Memory as in [Sizing the computer](#sizing-the-computer); at least 10 GB of free disk space plus room for audit logs; at least one USB port | Any manufacturer | 1 per RCTab installation, plus 1 prepared spare recommended | Manufacturer or authorized reseller |
-| Operating system | Microsoft Windows, 64-bit | Any supported version| Microsoft | 1 license per computer                                      | Microsoft or authorized reseller |
-| Removable media | USB flash drives; hardware-encrypted drives recommended | Large enough for the CVR exports and results                                                                                                | Any manufacturer | One for each election| Manufacturer or authorized reseller |
+| Item | Type | Size, value or range | Manufacturer designation | Quantity | Source |
+|---|---|---|---|---|---|
+| Windows computer | 64-bit (x64) desktop or laptop, with any version of Windows supported by Microsoft | 16 GB of memory recommended (see [Sizing the computer](#sizing-the-computer)); at least 10 GB of free disk space plus room for audit logs | Any manufacturer | 1 per RCTab installation | Manufacturer or authorized reseller |
+| Removable media | USB flash drives | Large enough for the CVR exports and results | Any manufacturer | At least 1 for each purpose in [Media Transport and Record Storage](operations/media-transport-and-storage.md), plus 1 for the baseline installer | Manufacturer or authorized reseller |
 
 ### Sizing the computer
 
-RCTab has been tested to confidently tabulate 1,000,000 ballot contests for all supported vendors. At least 16GB of memory is recommended for the RCTab workstation. 
+RCTab has been tested to confidently tabulate 1,000,000 ballot contests for all supported vendors. At least 16 GB of memory is recommended for the RCTab computer.
 If memory constraints ever become an issue when tabulating, use **Tools → Increase RCTab Memory**.

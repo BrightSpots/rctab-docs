@@ -10,8 +10,6 @@ RCTab records what it does in logs that election staff, auditors and test labora
 | **Operator log** | Every message shown to the user, across all sessions, plus the hashes of finished audit log files | The folder RCTab is started from: `rcv_0.log` and `rcv_1.log` |
 | **On-screen log** | The messages shown in the log panel at the bottom of the RCTab window | Not saved separately; the same messages are in the operator log |
 
-Windows also keeps its own event logs, viewable in the Windows Event Viewer.
-
 `<timestamp>` is the date and time the tabulation started, in the form `yyyy-MM-dd_HH-mm`. It is the same timestamp used in the names of the tabulation's output files; see [Data Formats](../data-formats.md#output-file-names-and-locations).
 
 ### Audit log

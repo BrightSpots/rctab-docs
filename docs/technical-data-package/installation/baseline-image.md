@@ -1,11 +1,10 @@
 # Baseline Image and Replication
 
-The baseline for each version of RCTab is the verified RCTab release itself, identified by two hashes:
+The baseline for each version of RCTab is the verified RCTab release itself
 
 - **The installer hash:** the SHA-512 hash of the Windows installer, `rctab_<version>_Windows_X64.exe`, published with the release in `rctab_<version>_Windows_X64.exe.sha512`. Every RCTab computer is set up from an installer with this hash.
-- **The golden hash:** the hash of the contents of the release's application image, published in `rctab_<version>_Windows_X64.zip.golden.sha512`. A [trusted build](trusted-build.md) of the published source code produces the same golden hash, which ties the release to its source code.
 
-The Windows configuration of each RCTab computer is reproduced by following the [Windows Hardening Procedure](../security/windows-hardening.md).
+The computer and its Windows configuration are not part of the baseline: RCTab does not depend on a particular computer or Windows configuration (see [The Windows computer](../system-overview.md#the-windows-computer)). What is replicated is the RCTab installation.
 
 !!! warning "To do"
     Decide how to address the requirement that the baseline be verified with a digital signature.
@@ -22,7 +21,7 @@ When a jurisdiction first installs a version of RCTab:
 
 To set up another RCTab computer:
 
-1. Harden the computer with the [Windows Hardening Procedure](../security/windows-hardening.md).
+1. Choose any [Windows computer](../system-overview.md#the-windows-computer).
 2. Take the installer from the baseline media and confirm that its SHA-512 hash matches the recorded installer hash.
 3. Install RCTab from it, following [Installing RCTab](index.md#installing-rctab), and confirm the version shown when RCTab starts.
 

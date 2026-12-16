@@ -1,6 +1,6 @@
 # Procurement of RCTab and COTS Software
 
-This page describes where RCTab and the commercial off-the-shelf (COTS) software it runs with must be obtained, and how to confirm that what was obtained is authentic.
+This page describes where RCTab and the commercial off-the-shelf (COTS) items it is used with must be obtained, and how to confirm that what was obtained is authentic.
 
 ## RCTab
 
@@ -38,10 +38,7 @@ All COTS software and hardware used with RCTab is obtained on the open market, d
 
 | Item | Source |
 |---|---|
-| Microsoft Windows | Microsoft or an authorized reseller; installation media made with Microsoft's official tools |
-| Windows updates and Microsoft Defender definitions | Microsoft Update Catalog and Microsoft's security intelligence download page |
-| LibreOffice | [libreoffice.org](https://www.libreoffice.org), verified against the SHA-256 hash published there |
-| XML Notepad | Its official Microsoft project site, verified against the published SHA-256 hash |
-| Computer and removable media | The manufacturer or an authorized reseller; see [Maintenance and Troubleshooting](../maintenance.md) |
+| [Windows computer](../system-overview.md#the-windows-computer), with Microsoft Windows | Any manufacturer or authorized reseller |
+| Removable media | Any manufacturer or authorized reseller |
 
 RCTab's own third-party libraries are part of the RCTab release and are not obtained separately; their sources are described in [Provenance of procured software](../system-overview.md#provenance-of-procured-software).
